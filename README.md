@@ -10,7 +10,7 @@ A planner for wellness trips to Hainan in Chinese, English and Russian. It turns
 
 It's an early prototype that runs on fixed rules with sample data. I'm testing whether language models keep dates, prices and "not confirmed yet" intact across the three languages, without adding promises.
 
-**First run:** Grok in Fast mode on 30 short service messages, every output read by hand. All 30 kept their facts and none added a fee or a promise. That mostly shows the set is too easy, so a harder one is next.
+In one Grok Fast run, I marked all 30 short translations as meeting the checklist. I found no added fees or promises. Next I'll test whether translations preserve what each time or price refers to.
 
 [Try the demo](https://waynendo1.github.io/isledesk/) · [Read the code](https://github.com/Waynendo1/isledesk) · [See the first Grok run](https://github.com/Waynendo1/isledesk/blob/main/evaluations/runs/2026-12-18-grok-fast.md) · [See the 30 test cases](https://github.com/Waynendo1/isledesk/blob/main/evaluations/cases.json)
 
